@@ -32,6 +32,6 @@ STAN script containing model parameters to be incorporated into R when modeling 
 
 # Other
 
-###1434_Numb_Standardization.R
+### 1434_Numb_Standardization.R
 
 Due to discrepencies in the chemical numbering between cell line 1434 and the other of the cell lines, this script was written to correct the chemical numbers in cell line 1434 to the chemical number system utilized by the rest of the cell lines. The script outputs Nonblinded.peak.parms.stdnum.sum.dat, which can be used as input into modeling
