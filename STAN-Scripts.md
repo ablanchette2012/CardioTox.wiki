@@ -3,11 +3,11 @@
 
 Requires chemicals .DAT file, STAN files. Outputs pdf and csv files for each cardiotox parameter. Output pdf files contain information regarding model fit, dose response, parameter distribution. CSV files contain modeling data. Additional quality of life improvements include an if statement to bypass the creation of a new clean csv input if one already exists in the directory and an added code chunk that formats the outputted csv files so they may be immediately used as input
 
-## conc_resp_v4_up.stan
+## conc_resp_v5_up.stan
 
 STAN script containing model parameters to be incorporated into R when modeling R script is run. Specifically, this file provides a Bayesian fit to input data assuming a positive (upwards) dose-response. Additionally, calculates EC50 and EC100
 
-## conc_resp_v4_dn.stan
+## conc_resp_v5_dn.stan
 
 STAN script containing model parameters to be incorporated into R when modeling R script is run. Specifically, this file provides a Bayesian fit to input data assuming a negative (downwards) dose-response. Additionally, calculates EC50 and EC100
 
